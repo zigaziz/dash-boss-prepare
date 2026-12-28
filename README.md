@@ -4,4 +4,4 @@
 
 网页：https://zigaziz.github.io/dash-boss-prepare/
 
-- `design.html`：每个 Boss 的动作预览、分段说明和参考视频（待确认）
+- `design.html`：每个 Boss 的动作预览、分段说明和参考视频（2026-12-28 已全部确认，制作中；特效尽量复用每个 Boss 自己的攻击特效）
